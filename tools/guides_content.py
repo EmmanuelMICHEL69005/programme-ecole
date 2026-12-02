@@ -65,6 +65,14 @@ S = {
                       'https://ien-arbresle.circo.ac-lyon.fr/spip/IMG/pdf/cyclesJO.pdf'),
     'onisep_dnb': ("Onisep — Le diplôme national du brevet (session 2026)",
                    'https://www.onisep.fr/orientation/le-college/le-diplome-national-du-brevet'),
+    'prog_c2_fr': ("Ministère de l'Éducation nationale — Programme de français du cycle 2 (annexe de l'arrêté du 22 octobre 2024, Bulletin officiel n° 41 du 31 octobre 2024)",
+                   'https://education.gouv.fr/sites/default/files/ensel135_annexe3.pdf'),
+    'prog_c3_fr': ("Ministère de l'Éducation nationale — Programme de français pour le cycle 3 (annexe de l'arrêté du 10 avril 2025, Bulletin officiel n° 16 du 17 avril 2025)",
+                   'https://www.education.gouv.fr/sites/default/files/ensel620_annexe1.pdf'),
+    'eval_cm2_conj': ("Éduscol — Évaluations nationales de début de CM2, fiche d'intervention français « Mémoriser les temps de conjugaison » (septembre 2026)",
+                      'https://eduscol.education.gouv.fr/sites/default/files/document/2026evaluationdebutcm2francaismemorisertempsconjugaison-130027.pdf'),
+    'oqlf_aux': ("Office québécois de la langue française, Banque de dépannage linguistique — AVOIR et ÊTRE : auxiliaires essentiels à la conjugaison",
+                 'https://vitrinelinguistique.oqlf.gouv.qc.ca/24224/la-grammaire/le-verbe/auxiliaires/emploi-des-auxiliaires-avoir-et-etre'),
 }
 
 def stat(big, text, src):
@@ -927,6 +935,131 @@ ARTICLES.append(dict(
          ('homophones-a-a-et-est-son-sont.html', 'Les homophones', 'a/à, et/est, son/sont…'),
          ('aide.html', "Toute l'aide aux élèves", 'Maths et français')],
     sources=['programmes'],
+))
+
+ARTICLES.append(dict(
+    slug='conjuguer-au-passe-compose', hub='aide', icon='⏪',
+    kicker='Aide élèves · Français',
+    title="Conjuguer au passé composé : être ou avoir ? La méthode simple",
+    seo_title="Conjuguer au passé composé : être ou avoir ?",
+    description="Conjuguer au passé composé sans se tromper : choisir être ou avoir, trouver le participe passé (é, i, u…), accorder, éviter « j'ai tombé ». Exercices corrigés.",
+    intro="« J'ai tombé » ou « je suis tombé » ? « Il a pris » ou « il a prit » ? Le passé composé se construit toujours de la même façon, avec deux mots. Il suffit de choisir le bon auxiliaire et le bon participe passé. On y va étape par étape.",
+    minutes=6,
+    updated='2026-12-02', updated_fr='2 décembre 2026',
+    tldr=[
+        "Passé composé = <strong>auxiliaire avoir ou être au présent</strong> + <strong>participe passé</strong> : j'<strong>ai</strong> chant<strong>é</strong>, je <strong>suis</strong> parti.",
+        "La plupart des verbes se conjuguent avec <strong>avoir</strong>. <strong>Être</strong> sert pour certains verbes de mouvement ou de changement (aller, venir, partir, tomber, naître…) et pour les verbes comme <em>se lever</em>.",
+        "Participe passé : <strong>-é</strong> pour les verbes en -er (chanté), <strong>-i</strong> pour les verbes comme finir (fini), et des formes à apprendre pour les autres (pris, fait, venu, vu…).",
+        "Avec <strong>être</strong>, le participe passé s'accorde avec le sujet : elle est parti<strong>e</strong>, ils sont venu<strong>s</strong>.",
+        "À la forme négative, <em>ne… pas</em> entoure l'auxiliaire : je <strong>n'</strong>ai <strong>pas</strong> fini.",
+    ],
+    body=f"""
+<h2>C'est quoi, le passé composé ?</h2>
+<p>C'est un temps qu'on utilise très souvent pour raconter ce qui s'est passé : « Hier, j'<strong>ai joué</strong> au foot. » « Ce matin, je <strong>suis arrivé</strong> en retard. »</p>
+<p>Il est toujours formé de <strong>deux mots</strong> :</p>
+<ul>
+<li>l'<strong>auxiliaire</strong> avoir ou être, conjugué au <strong>présent</strong> (j'ai, tu as… ou je suis, tu es…) ;</li>
+<li>le <strong>participe passé</strong> du verbe (chanté, fini, venu, pris…).</li>
+</ul>
+{quote("Passé composé : auxiliaire avoir/être conjugué au présent + participe passé se terminant par « é », « i », « u »...", "Éduscol, fiche des évaluations nationales de début de CM2, 2026")}
+<div class="g-table-wrap"><table class="g-table">
+<thead><tr><th>Avec avoir : chanter</th><th>Avec être : partir</th></tr></thead>
+<tbody>
+<tr><td>j'ai chanté</td><td>je suis parti(e)</td></tr>
+<tr><td>tu as chanté</td><td>tu es parti(e)</td></tr>
+<tr><td>il / elle a chanté</td><td>il est parti / elle est partie</td></tr>
+<tr><td>nous avons chanté</td><td>nous sommes parti(e)s</td></tr>
+<tr><td>vous avez chanté</td><td>vous êtes parti(e)s</td></tr>
+<tr><td>ils / elles ont chanté</td><td>ils sont partis / elles sont parties</td></tr>
+</tbody></table></div>
+<p>Si tu ne connais pas encore par cœur le présent de être et de avoir, commence par là : c'est la moitié du travail.</p>
+
+<h2>Être ou avoir : comment choisir ?</h2>
+<p>Bonne nouvelle : <strong>avoir est l'auxiliaire le plus utilisé</strong>. J'ai mangé, tu as fini, il a pris, nous avons vu…</p>
+<p>On utilise <strong>être</strong> dans deux cas :</p>
+<ul>
+<li>avec certains verbes qui expriment un <strong>mouvement</strong> ou un <strong>changement</strong>, comme : aller, arriver, devenir, entrer, mourir, naître, partir, rester, sortir, tomber, venir ;</li>
+<li>avec les verbes qui se conjuguent avec <em>me, te, se</em> (les verbes pronominaux) : je <strong>me suis</strong> levé, tu <strong>t'es</strong> trompé, il <strong>s'est</strong> lavé.</li>
+</ul>
+<div class="g-tip"><strong>Astuce :</strong> dis la phrase à voix haute. « Je suis tombé » sonne juste, « j'ai tombé » sonne faux. Si tu hésites encore, regarde si le verbe fait partie de la liste ci-dessus.</div>
+<p>Et les verbes être et avoir eux-mêmes ? Ils se conjuguent tous les deux avec <strong>avoir</strong> : j'<strong>ai été</strong> malade, j'<strong>ai eu</strong> peur.</p>
+<div class="g-warn"><strong>Piège :</strong> quelques verbes peuvent prendre les deux auxiliaires. Quand on peut poser la question « quoi ? » juste après le verbe (il a un complément d'objet direct), on prend <strong>avoir</strong>. Le soleil <strong>est</strong> sorti. Mais : j'<strong>ai</strong> sorti le chien (j'ai sorti quoi ? le chien). De même : je <strong>suis</strong> monté au grenier, mais j'<strong>ai</strong> monté la valise.</div>
+
+<h2>Comment trouver le participe passé ?</h2>
+<div class="g-table-wrap"><table class="g-table">
+<thead><tr><th>Le verbe</th><th>Le participe passé</th><th>Exemples</th></tr></thead>
+<tbody>
+<tr><td>Verbes en -er (1er groupe), et aussi aller</td><td>finit par <strong>-é</strong></td><td>chanter → chanté · jouer → joué · aller → allé</td></tr>
+<tr><td>Verbes en -ir comme finir (nous fin<strong>issons</strong>) : 2e groupe</td><td>finit par <strong>-i</strong></td><td>finir → fini · choisir → choisi · grandir → grandi</td></tr>
+<tr><td>Les autres verbes (3e groupe)</td><td>à apprendre</td><td>venir → venu · voir → vu · pouvoir → pu · vouloir → voulu · partir → parti · prendre → pris · dire → dit · faire → fait</td></tr>
+<tr><td>être et avoir</td><td>à apprendre</td><td>être → été · avoir → eu</td></tr>
+</tbody></table></div>
+<div class="g-tip"><strong>Astuce pour la dernière lettre :</strong> mets le participe passé au féminin. Une leçon apprise → pris avec un <strong>s</strong>. Une chose faite → fait avec un <strong>t</strong>. Une phrase dite → dit avec un <strong>t</strong>. Une histoire finie → fini, sans lettre muette.</div>
+<p><strong>-é ou -er ?</strong> Après l'auxiliaire, on écrit le participe passé, jamais l'infinitif. Pour vérifier, remplace par un verbe comme <em>venir</em> : « je suis venu » ✔, donc « je suis tomb<strong>é</strong> ». La méthode complète est dans notre guide sur <a href="accord-du-participe-passe.html">l'accord du participe passé</a>.</p>
+
+<h2>Faut-il accorder le participe passé ?</h2>
+<p><strong>Avec être</strong>, le participe passé s'accorde avec le sujet, comme un adjectif :</p>
+<ul>
+<li>Léo est venu. · Léa est venu<strong>e</strong>.</li>
+<li>Les garçons sont venu<strong>s</strong>. · Les filles sont venu<strong>es</strong>.</li>
+</ul>
+<div class="g-warn"><strong>Attention :</strong> quand une fille écrit « je », elle accorde au féminin : « je suis tombé<strong>e</strong> », « je suis arrivé<strong>e</strong> ».</div>
+<p><strong>Avec avoir</strong>, le participe passé ne s'accorde <strong>pas avec le sujet</strong> : les filles ont jou<strong>é</strong>. Il existe un cas particulier, quand le complément d'objet direct est placé avant le verbe (« la pomme que j'ai mangée ») : il est étudié surtout à partir du CM2 et tout est expliqué dans <a href="accord-du-participe-passe.html">notre guide sur l'accord du participe passé</a>. Pour les verbes avec <em>me, te, se</em>, l'accord a aussi des cas particuliers, que tu étudieras plus tard.</p>
+
+<h2>Et à la forme négative ?</h2>
+<p><em>Ne… pas</em> se place <strong>autour de l'auxiliaire</strong>, pas autour du participe passé :</p>
+<ul>
+<li>Je <strong>n'</strong>ai <strong>pas</strong> fini. (et non « je n'ai fini pas »)</li>
+<li>Elle <strong>n'</strong>est <strong>pas</strong> venue.</li>
+<li>Nous <strong>n'</strong>avons <strong>jamais</strong> vu la mer.</li>
+</ul>
+
+<h2>Les erreurs à éviter</h2>
+<p>Lors des évaluations nationales de début de CM2, les élèves devaient conjuguer « tomber » au passé composé avec « je ». Parmi les réponses fausses relevées dans la fiche du ministère, on trouve :</p>
+<div class="g-table-wrap"><table class="g-table">
+<thead><tr><th>Réponse fausse</th><th>Pourquoi c'est faux</th><th>La bonne réponse</th></tr></thead>
+<tbody>
+<tr><td>j'ai tombé</td><td>tomber se conjugue avec <strong>être</strong></td><td>je suis tombé(e)</td></tr>
+<tr><td>je suis tomber</td><td>c'est l'infinitif, pas le participe passé</td><td>je suis tombé(e)</td></tr>
+<tr><td>je tombais</td><td>c'est l'imparfait, en un seul mot</td><td>je suis tombé(e)</td></tr>
+</tbody></table></div>
+<p>Un autre piège : écrire « il a pri<strong>t</strong> » ou « il a fini<strong>t</strong> ». Le participe passé de prendre est <strong>pris</strong> (une leçon apprise), celui de finir est <strong>fini</strong> (une histoire finie).</p>
+
+<h2>Passé composé ou imparfait ?</h2>
+<p>Les deux parlent du passé, mais pas de la même façon. Pour les distinguer, la fiche du ministère donne ce repère :</p>
+{quote("L'imparfait est le temps de la description, de la durée de l'action dans le passé. Le passé composé évoque des événements plus brefs et récents…", "Éduscol, fiche des évaluations nationales de début de CM2, 2026")}
+<p>Exemple : « Il <strong>pleuvait</strong> (description) quand je <strong>suis sorti</strong> (un événement). » Retiens aussi la forme : l'imparfait s'écrit en <strong>un seul mot</strong>, le passé composé en <strong>deux mots</strong>.</p>
+
+<h2>En quelle classe apprend-on le passé composé ?</h2>
+<p>D'après les programmes officiels de français :</p>
+<ul>
+<li><strong>au CE1</strong>, on apprend le passé composé de être, de avoir et des verbes du 1er groupe ;</li>
+<li><strong>au CE2</strong>, on ajoute des verbes irréguliers très courants : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre ;</li>
+<li><strong>au CM1</strong>, on ajoute les verbes du 2e groupe (comme finir), on apprend la forme négative et l'accord du participe passé avec être ;</li>
+<li><strong>au CM2 et en 6e</strong>, on consolide les temps composés et on étudie l'accord avec le complément d'objet direct quand l'auxiliaire est avoir.</li>
+</ul>
+{quote("Connaître la composition du passé composé en deux parties (auxiliaire + participe passé) ; retrouver la forme infinitive du verbe", "Programme de français du cycle 3, objectifs du CM1, Bulletin officiel n° 16 du 17 avril 2025")}
+
+<h2>Je m'entraîne</h2>
+<p>Choisis ta classe. Relis la leçon si tu as un doute, puis fais les exercices : la correction est immédiate.</p>
+<div class="g-cta">
+<a href="conjugaison-ce1.html">Conjugaison CE1<small>Passé composé avec être</small></a>
+<a href="conjugaison-ce2.html">Conjugaison CE2<small>Passé composé avec avoir</small></a>
+<a href="conjugaison-cm1.html">Conjugaison CM1<small>Auxiliaire avoir ou être ?</small></a>
+<a href="conjugaison-cm2.html">Conjugaison CM2<small>Reconnaître les temps</small></a>
+</div>
+<p>Leçons : <a href="cours-conjugaison-ce2.html">cours CE2</a> · <a href="cours-conjugaison-cm1.html">cours CM1</a> · <a href="cours-conjugaison-6e.html">cours 6e</a>. Tu confonds aussi <em>a</em> et <em>à</em> ? Lis <a href="homophones-a-a-et-est-son-sont.html">notre guide des homophones</a>.</p>
+""",
+    faq=[
+        ("Comment savoir si un verbe se conjugue avec être ou avoir au passé composé ?", "La plupart des verbes se conjuguent avec avoir. On utilise être avec certains verbes de mouvement ou de changement (aller, arriver, devenir, entrer, mourir, naître, partir, rester, sortir, tomber, venir) et avec les verbes pronominaux comme se lever. Dire la phrase à voix haute aide souvent."),
+        ("Pourquoi écrit-on « elle est partie » mais « elle a mangé » ?", "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet (elle → partie). Avec avoir, il ne s'accorde pas avec le sujet (elle a mangé)."),
+        ("Comment savoir comment se termine le participe passé de prendre, faire ou dire ?", "Mets-le au féminin : une leçon apprise, une chose faite, une phrase dite. On entend le s ou le t, donc on écrit pris, fait, dit."),
+        ("Quelle est la différence entre le passé composé et l'imparfait ?", "Le passé composé s'écrit en deux mots (j'ai joué) et raconte un événement. L'imparfait s'écrit en un seul mot (je jouais) et sert plutôt à décrire ou à dire qu'une action durait."),
+    ],
+    cta=[('conjugaison-cm1.html', 'Exercices conjugaison CM1', 'Corrigés tout de suite'),
+         ('accord-du-participe-passe.html', "L'accord du participe passé", 'Être, avoir, COD placé avant'),
+         ('aide.html', "Toute l'aide aux élèves", 'Maths et français')],
+    sources=['prog_c2_fr', 'prog_c3_fr', 'eval_cm2_conj', 'oqlf_aux'],
 ))
 
 # ════════════════════════════════════════════════════════════════════
