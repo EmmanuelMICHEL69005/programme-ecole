@@ -20,7 +20,8 @@ RES = json.load(open('tools/ressources.json', encoding='utf-8')) if os.path.exis
 
 CLUSTERS = [
     ('parents', 'Accompagner les devoirs', ['aider-son-enfant-a-faire-ses-devoirs', 'motiver-son-enfant-pour-les-devoirs',
-                                            'combien-de-temps-de-devoirs-par-age', 'mon-enfant-n-y-arrive-pas', 'comment-apprendre-une-lecon']),
+                                            'combien-de-temps-de-devoirs-par-age', 'mon-enfant-n-y-arrive-pas', 'comment-apprendre-une-lecon',
+                                            'soutien-scolaire-gratuit']),
     ('parents', 'Programme et ressources gratuites', ['exercices-gratuits', 'entree-en-sixieme']),
     ('parents', 'Méthode et révisions', ['reviser-un-controle', 'reviser-pendant-les-vacances']),
     ('parents', "Comprendre l'école", ['cned-cours-par-correspondance-primaire', 'classes-et-ages-ecole-primaire-college']),

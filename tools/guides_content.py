@@ -73,6 +73,18 @@ S = {
                       'https://eduscol.education.gouv.fr/sites/default/files/document/2026evaluationdebutcm2francaismemorisertempsconjugaison-130027.pdf'),
     'oqlf_aux': ("Office québécois de la langue française, Banque de dépannage linguistique — AVOIR et ÊTRE : auxiliaires essentiels à la conjugaison",
                  'https://vitrinelinguistique.oqlf.gouv.qc.ca/24224/la-grammaire/le-verbe/auxiliaires/emploi-des-auxiliaires-avoir-et-etre'),
+    'pap2027': ("Projet annuel de performances « Enseignement scolaire », annexe au projet de loi de finances pour 2027 (document publié par l'Assemblée nationale)",
+                'https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1128234/file/PAP%202027%20-%20Enseignement%20scolaire.pdf'),
+    'ih2ef_college': ("IH2EF (ministère de l'Éducation nationale) — Dispositifs pédagogiques concernant les collégiens (mis à jour le 4 novembre 2026)",
+                      'https://www.ih2ef.gouv.fr/dispositifs-pedagogiques-concernant-les-collegiens'),
+    'ih2ef_accomp': ("IH2EF (ministère de l'Éducation nationale) — Accompagnement pédagogique et redoublement des écoliers, collégiens et lycéens (décret n° 2024-228 du 16 mars 2024)",
+                     'https://www.ih2ef.gouv.fr/accompagnement-pedagogique-et-redoublement-des-ecoliers-collegiens-et-lyceens'),
+    'sp_decrochage': ("Service Public — Que peut faire un jeune de moins de 16 ans en décrochage scolaire ? (Devoirs faits, PPRE, tutorat ; fiche vérifiée le 5 décembre 2025)",
+                      'https://www.service-public.gouv.fr/particuliers/vosdroits/F229'),
+    'sp_devoirs_prim': ("Service Public — Peut-on donner à un élève du primaire des devoirs à faire à la maison ? (fiche vérifiée le 30 octobre 2026)",
+                        'https://www.service-public.gouv.fr/particuliers/vosdroits/F21842'),
+    'sp_vacances': ("Service Public — Vacances apprenantes, le dispositif qui mêle activités et apprentissage (25 mars 2025)",
+                    'https://www.service-public.gouv.fr/particuliers/actualites/A16527'),
 }
 
 def stat(big, text, src):
@@ -410,6 +422,80 @@ ARTICLES.append(dict(
          ('cours.html', 'Toutes les leçons', 'Du CP à la 3e'),
          ('aider-son-enfant-a-faire-ses-devoirs.html', 'Le guide des devoirs', 'Pour les parents')],
     sources=['roediger', 'dunlosky', 'dehaene', 'sommeil'],
+))
+
+ARTICLES.append(dict(
+    slug='soutien-scolaire-gratuit', hub='parents', icon='🤲',
+    kicker='Guide parents · Aides de l\'école',
+    title="Soutien scolaire gratuit : toutes les aides proposées par l'école, du CP à la 3e",
+    seo_title="Soutien scolaire gratuit : les aides de l'école",
+    description="Soutien scolaire gratuit : APC, stages de réussite, PPRE, Devoirs faits au collège, vacances apprenantes. Ce que l'école propose et comment le demander.",
+    intro="Votre enfant a besoin d'un coup de pouce ? Avant de chercher des cours particuliers, sachez que l'école et le collège publics organisent eux-mêmes plusieurs aides, pendant l'année et pendant les vacances. Voici lesquelles, pour qui, et à qui les demander.",
+    minutes=7,
+    updated='2026-12-09', updated_fr='9 décembre 2026',
+    tldr=[
+        "À l'école (CP-CM2), l'enseignant peut proposer des <strong>activités pédagogiques complémentaires (APC)</strong> en petits groupes, en plus des 24 heures de classe.",
+        "Pendant les vacances, des <strong>stages de réussite</strong> accueillent des élèves volontaires en difficulté en français ou en maths, par groupes de 5 ou 6 à l'école élémentaire.",
+        "Au collège, <strong>Devoirs faits</strong> est gratuit : obligatoire en 6e, ouvert aux volontaires de la 5e à la 3e.",
+        "Si les difficultés sont plus marquées, l'équipe peut mettre en place un <strong>PPRE</strong>, un plan d'aide personnalisé centré sur le français et les maths.",
+        "La porte d'entrée est toujours la même : <strong>l'enseignant</strong> à l'école, le <strong>professeur principal</strong> au collège.",
+    ],
+    body=f"""
+<h2>Quelles aides existent à l'école primaire ?</h2>
+<h3>Les activités pédagogiques complémentaires (APC)</h3>
+<p>Les APC ont lieu <strong>en plus des 24 heures d'enseignement hebdomadaires</strong>, en <strong>petits groupes</strong>, sous la conduite de l'enseignant. Elles servent à apporter des aides directes aux apprentissages, des aides méthodologiques ou à participer à des activités inscrites au projet d'école. Demandez à l'enseignant si votre enfant peut en bénéficier et à quel moment elles ont lieu.</p>
+
+<h3>Les stages de réussite pendant les vacances</h3>
+<p>Les stages de réussite s'adressent aux <strong>élèves volontaires</strong> qui éprouvent des difficultés en français et/ou en mathématiques. Ils sont animés par des enseignants volontaires, qui adaptent le contenu aux besoins de chaque élève.</p>
+{stat("5 jours × 3 h", "À l'école élémentaire, un stage de réussite dure cinq jours, à raison de trois heures par jour, avec des groupes de cinq ou six élèves. Ils sont organisés à l'automne, au printemps, au début et à la fin des vacances d'été.", "Projet annuel de performances « Enseignement scolaire », PLF 2027")}
+<p>Ces stages, d'abord pensés pour les CM1 et CM2, ont été élargis à tous les niveaux en 2020 ; depuis le printemps 2023, ils sont aussi proposés aux élèves de CP. Lorsqu'ils font partie d'un plan d'aide personnalisé (PPRE), il faut l'<strong>accord des parents</strong>, et ils sont limités à trois semaines par an. Si vous pensez que votre enfant en aurait besoin, parlez-en à l'enseignant bien avant les vacances.</p>
+
+<h3>Et les devoirs du soir ?</h3>
+<p>À l'école élémentaire, l'enseignant ne peut pas donner de travail <strong>écrit</strong> à faire en dehors de la classe : le soir, c'est de la lecture, une petite recherche ou des leçons à apprendre. Pour organiser ce moment sans conflit, lisez notre guide <a href="aider-son-enfant-a-faire-ses-devoirs.html">Aider son enfant à faire ses devoirs</a>.</p>
+
+<h2>Quelles aides au collège ?</h2>
+<h3>Devoirs faits : l'aide aux devoirs au collège</h3>
+<p><strong>Devoirs faits</strong> permet de faire ses devoirs au collège, avant de rentrer chez soi, sur un temps d'étude accompagnée. Il est <strong>gratuit</strong>, <strong>obligatoire pour tous les élèves de 6e</strong> et ouvert aux élèves <strong>volontaires de la 5e à la 3e</strong>. Il vise en priorité les élèves qui n'ont pas à la maison les meilleures conditions pour travailler.</p>
+{stat("≈ 3 h", "par semaine et par élève : c'est le volume horaire indiqué par le ministère pour Devoirs faits. Chaque collège fixe ensuite sa propre organisation.", "Projet annuel de performances « Enseignement scolaire », PLF 2027")}
+<p>Les élèves sont encadrés par des enseignants volontaires, des assistants d'éducation, des volontaires du service civique, des associations ou des étudiants. Vous êtes informé du travail effectué par votre enfant, et certains collèges proposent aussi une version <strong>à distance</strong>. Pour l'inscrire, adressez-vous au professeur principal ou à la vie scolaire.</p>
+
+<h3>Les autres accompagnements au collège</h3>
+<ul>
+<li><strong>L'accompagnement personnalisé</strong> concerne tous les collégiens : il s'appuie sur la différenciation selon les besoins et vise une autonomie progressive dans le travail personnel.</li>
+<li><strong>En 6e et en 5e</strong>, depuis la rentrée 2026, un accompagnement renforcé peut être mis en place en français et en mathématiques, par exemple avec des groupes à effectifs réduits ou constitués selon les besoins repérés par les professeurs.</li>
+<li><strong>En 4e et en 3e</strong>, un soutien renforcé peut être proposé aux élèves pour préparer le diplôme national du brevet.</li>
+<li><strong>L'accompagnement éducatif</strong> (aide au travail personnel, sport, culture, langues) concerne principalement les collèges de l'éducation prioritaire (REP et REP+).</li>
+</ul>
+<p>Pour bien démarrer le collège, lisez aussi <a href="entree-en-sixieme.html">Réussir l'entrée en 6e</a>.</p>
+
+<h2>Qu'est-ce qu'un PPRE ?</h2>
+<p>Le <strong>programme personnalisé de réussite éducative</strong> (PPRE) est un plan d'actions individualisé, mis en place quand l'équipe éducative repère chez un élève des difficultés qui risquent de gêner sa scolarité. Il existe à l'école comme au collège. Il se concentre essentiellement sur le <strong>français</strong> et les <strong>mathématiques</strong> (parfois aussi la première langue vivante) et prévoit un moyen de mesurer les progrès.</p>
+<p>Bon à savoir : à l'école primaire, depuis le décret du 16 mars 2024, la participation de l'élève au dispositif d'aide mis en place par l'équipe pédagogique est <strong>obligatoire</strong>.</p>
+<p>Votre accord n'est pas nécessaire pour mettre en place un PPRE, mais votre adhésion aide beaucoup à sa réussite. N'hésitez pas à demander à l'enseignant quels sont les objectifs du PPRE et comment vous pouvez y contribuer à la maison.</p>
+
+<h2>Et pendant les vacances d'été ?</h2>
+<p>L'opération <strong>Vacances apprenantes</strong>, reconduite pour l'été 2026, regroupe plusieurs dispositifs qui mêlent renforcement scolaire et activités culturelles ou sportives, pour les élèves du CP à la terminale. Par exemple, l'<strong>École ouverte</strong> propose, pendant les vacances, un programme associant renforcement scolaire et activités sportives et culturelles, dans l'école ou le collège de l'élève ou dans un établissement proche. Les stages de réussite en font aussi partie. Pour savoir ce qui est proposé près de chez vous, renseignez-vous auprès de l'école ou du collège. Pour garder les acquis à la maison, voyez aussi <a href="reviser-pendant-les-vacances.html">Réviser pendant les vacances</a>.</p>
+
+<h2>Comment demander de l'aide pour votre enfant ?</h2>
+<ol class="g-steps">
+<li><strong>Notez ce que vous observez</strong> : quelle matière, quel type d'exercice, depuis quand, combien de temps prennent les devoirs.</li>
+<li><strong>Demandez un rendez-vous</strong> à l'enseignant (école) ou au professeur principal (collège), par le cahier de liaison ou l'ENT.</li>
+<li><strong>Posez des questions précises</strong> : « Mon enfant peut-il participer aux APC ? », « Y a-t-il un stage de réussite aux prochaines vacances ? », « Comment l'inscrire à Devoirs faits ? »</li>
+<li><strong>Faites le point</strong> quelques semaines plus tard sur ce qui a changé.</li>
+</ol>
+<div class="g-tip"><strong>À la maison, en complément :</strong> des séances courtes et régulières suffisent. Nos <a href="exercices-gratuits.html">exercices gratuits et corrigés</a>, nos leçons courtes et nos <a href="ressources.html">fiches à imprimer</a> suivent le programme du CP à la 3e, sans inscription ni publicité. Si votre enfant bloque, lisez <a href="mon-enfant-n-y-arrive-pas.html">Mon enfant dit « je n'y arrive pas »</a>.</div>
+""",
+    faq=[
+        ("Devoirs faits est-il payant ?", "Non. Devoirs faits est gratuit. Il est obligatoire pour tous les élèves de 6e et ouvert aux élèves volontaires de la 5e à la 3e. Renseignez-vous auprès du professeur principal ou de la vie scolaire pour l'organisation dans le collège de votre enfant."),
+        ("Mon enfant peut-il refuser l'aide proposée par l'école ?", "À l'école primaire, la participation de l'élève au dispositif d'aide mis en place par l'équipe pédagogique est obligatoire depuis le décret du 16 mars 2024. Les stages de réussite, eux, reposent sur le volontariat de l'élève et, dans le cadre d'un PPRE, sur l'accord des parents. En cas de question, parlez-en directement avec l'enseignant."),
+        ("Qu'est-ce que les APC ?", "Les activités pédagogiques complémentaires ont lieu en plus des 24 heures de classe hebdomadaires, en petits groupes, avec l'enseignant. Elles servent à aider directement les élèves dans leurs apprentissages, à leur donner des méthodes ou à mener des activités du projet d'école."),
+        ("Mon enfant est en CP, peut-il suivre un stage de réussite ?", "Oui, c'est possible : depuis le printemps 2023, les stages de réussite sont aussi proposés aux élèves de CP. Parlez-en à l'enseignant bien avant les vacances."),
+        ("Faut-il donner son accord pour un PPRE ?", "Non, votre accord n'est pas nécessaire pour mettre en place un PPRE. Mais votre adhésion facilite sa réussite : demandez à l'enseignant les objectifs du plan et comment le soutenir à la maison."),
+    ],
+    cta=[('exercices-gratuits.html', 'Exercices gratuits du CP à la 3e', 'Corrigés, sans inscription'),
+         ('aider-son-enfant-a-faire-ses-devoirs.html', 'Aider son enfant à faire ses devoirs', 'Le guide complet'),
+         ('ressources.html', 'Fiches à imprimer', 'Plannings, méthodes, exercices avec corrigé')],
+    sources=['pap2027', 'ih2ef_accomp', 'ih2ef_college', 'sp_decrochage', 'sp_devoirs_prim', 'sp_vacances'],
 ))
 
 # ════════════════════════════════════════════════════════════════════
