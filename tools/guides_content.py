@@ -85,6 +85,8 @@ S = {
                         'https://www.service-public.gouv.fr/particuliers/vosdroits/F21842'),
     'sp_vacances': ("Service Public — Vacances apprenantes, le dispositif qui mêle activités et apprentissage (25 mars 2025)",
                     'https://www.service-public.gouv.fr/particuliers/actualites/A16527'),
+    'lyon_aireper': ("Académie de Lyon, Maths+ Rhône (référents mathématiques de circonscription) — Aire et périmètre : des concepts à construire sur le long terme",
+                     'https://maths-plus.edu69.ac-lyon.fr/wp-content/uploads/sites/92/2022/07/Mot-du-chercheur-aire-et-perimetre.pdf'),
 }
 
 def stat(big, text, src):
@@ -1478,6 +1480,126 @@ ARTICLES.append(dict(
          ('ressources.html', 'Fiche nombres décimaux à imprimer', 'Avec corrigé'),
          ('je-ne-comprends-pas-les-fractions.html', 'Comprendre les fractions', "L'explication simple")],
     sources=['prog_c3', 'bordeaux_c3', 'eval_cm2_dec'],
+))
+
+ARTICLES.append(dict(
+    slug='aire-et-perimetre', hub='aide', icon='📏',
+    kicker='Aide élèves · Maths',
+    title="Je confonds l'aire et le périmètre : comment ne plus me tromper",
+    seo_title="Aire et périmètre : la différence expliquée (CM1-6e)",
+    description="Aire et périmètre : la différence expliquée simplement, les formules du carré et du rectangle, les unités (cm, cm²), les pièges et des exercices corrigés.",
+    intro="Le périmètre et l'aire parlent de la même figure, mais ils ne mesurent pas du tout la même chose. Une fois que tu as compris laquelle « fait le tour » et laquelle « remplit l'intérieur », tu ne les confondras plus.",
+    minutes=6,
+    updated='2026-12-16', updated_fr='16 décembre 2026',
+    tldr=[
+        "Le <strong>périmètre</strong>, c'est la <strong>longueur du tour</strong> de la figure. Il s'exprime en cm, en m… comme une longueur.",
+        "L'<strong>aire</strong>, c'est la <strong>place à l'intérieur</strong> de la figure. Elle s'exprime en <strong>cm², dm², m²</strong>.",
+        "Rectangle : périmètre = <strong>2 × (longueur + largeur)</strong> ; aire = <strong>longueur × largeur</strong>. Carré : périmètre = <strong>4 × côté</strong> ; aire = <strong>côté × côté</strong>.",
+        "Piège : deux figures de <strong>même périmètre</strong> n'ont <strong>pas forcément la même aire</strong> (et inversement).",
+        "Astuce : une clôture, un ruban, une bordure → <strong>périmètre</strong>. De la peinture, du gazon, du carrelage → <strong>aire</strong>.",
+    ],
+    body=f"""
+<h2>Quelle est la différence entre l'aire et le périmètre ?</h2>
+<p>Imagine un jardin rectangulaire.</p>
+<ul>
+<li>Pour poser une <strong>clôture tout autour</strong>, tu as besoin de connaître la longueur du tour : c'est le <strong>périmètre</strong>.</li>
+<li>Pour semer du <strong>gazon sur tout le jardin</strong>, tu as besoin de savoir quelle place il occupe : c'est l'<strong>aire</strong>.</li>
+</ul>
+{quote("Il sait que le périmètre d'une figure plane est la longueur de son contour.", "Programme de mathématiques pour le cycle 3 (6e), Bulletin officiel n° 16 du 17 avril 2025")}
+<div class="g-tip"><strong>Pour t'en souvenir :</strong> le périmètre, c'est le chemin que fait une fourmi qui marche <strong>sur le bord</strong> de la figure. L'aire, c'est ce que tu <strong>recouvres</strong> quand tu colories tout l'intérieur.</div>
+
+<h2>Comment calculer le périmètre ?</h2>
+<p>On <strong>additionne les longueurs de tous les côtés</strong>. C'est tout ! Pour un rectangle de 6 cm de long et 4 cm de large :</p>
+<p>6 + 4 + 6 + 4 = <strong>20 cm</strong>.</p>
+<p>Comme les côtés opposés d'un rectangle sont égaux, on peut aller plus vite :</p>
+<ul>
+<li><strong>rectangle</strong> : périmètre = 2 × (longueur + largeur) = 2 × (6 + 4) = 20 cm ;</li>
+<li><strong>carré</strong> : les 4 côtés sont égaux, donc périmètre = 4 × côté. Un carré de 5 cm de côté a un périmètre de 4 × 5 = <strong>20 cm</strong>.</li>
+</ul>
+<p>Le périmètre est une <strong>longueur</strong> : il s'exprime en mm, cm, m ou km.</p>
+
+<h2>Comment calculer l'aire ?</h2>
+<p>On compte <strong>combien de petits carrés</strong> d'une unité on peut ranger à l'intérieur de la figure. Un <strong>centimètre carré</strong> (1 cm²), c'est l'aire d'un carré de 1 cm de côté.</p>
+<p>Dans le rectangle de 6 cm sur 4 cm, on peut ranger 4 rangées de 6 carreaux de 1 cm de côté : 6 × 4 = <strong>24 cm²</strong>. Voilà pourquoi :</p>
+<ul>
+<li><strong>rectangle</strong> : aire = longueur × largeur = 6 × 4 = 24 cm² ;</li>
+<li><strong>carré</strong> : aire = côté × côté. Le carré de 5 cm de côté a une aire de 5 × 5 = <strong>25 cm²</strong>.</li>
+</ul>
+<div class="g-warn"><strong>Attention aux unités :</strong> on écrit <strong>24 cm²</strong> (centimètres carrés), pas 24 cm. Si tu écris une aire en cm, ou un périmètre en cm², c'est le signe que tu as confondu les deux.</div>
+<p>Pour calculer vite, il faut bien connaître ses <a href="apprendre-les-tables-de-multiplication.html">tables de multiplication</a>.</p>
+
+<h2>Même périmètre = même aire ? Non !</h2>
+<p>C'est un piège classique : croire que si le tour est le même, l'intérieur est le même. Regarde ces trois figures, qui ont toutes un périmètre de <strong>20 cm</strong> :</p>
+<div class="g-table-wrap"><table class="g-table">
+<thead><tr><th>Figure</th><th>Périmètre</th><th>Aire</th></tr></thead>
+<tbody>
+<tr><td>Carré de 5 cm de côté</td><td>20 cm</td><td>25 cm²</td></tr>
+<tr><td>Rectangle de 6 cm sur 4 cm</td><td>20 cm</td><td>24 cm²</td></tr>
+<tr><td>Rectangle de 9 cm sur 1 cm</td><td>20 cm</td><td>9 cm²</td></tr>
+</tbody></table></div>
+<p>Et dans l'autre sens, des rectangles de <strong>même aire</strong> (12 cm²) peuvent avoir des périmètres très différents :</p>
+<ul>
+<li>4 cm sur 3 cm : aire 12 cm², périmètre <strong>14 cm</strong> ;</li>
+<li>6 cm sur 2 cm : aire 12 cm², périmètre <strong>16 cm</strong> ;</li>
+<li>12 cm sur 1 cm : aire 12 cm², périmètre <strong>26 cm</strong>.</li>
+</ul>
+<p>L'aire et le périmètre sont donc <strong>deux grandeurs indépendantes</strong> : l'une peut augmenter pendant que l'autre diminue. Des référents mathématiques de l'académie de Lyon expliquent que cette confusion est très répandue, et qu'elle vient souvent de l'intuition : on a tendance à penser que si une surface grandit, son tour grandit forcément aussi.</p>
+
+<h2>Et pour une figure en forme de L ?</h2>
+<p><strong>Exemple :</strong> une figure en L est formée d'un rectangle de 6 cm sur 2 cm, surmonté à gauche d'un rectangle de 2 cm sur 3 cm.</p>
+<ol class="g-steps">
+<li><strong>L'aire :</strong> on découpe en deux rectangles et on <strong>additionne leurs aires</strong> : 6 × 2 = 12 cm², puis 2 × 3 = 6 cm². Aire totale : 12 + 6 = <strong>18 cm²</strong>.</li>
+<li><strong>Le périmètre :</strong> on fait le tour de la figure, côté par côté : 6 + 2 + 4 + 3 + 2 + 5 = <strong>22 cm</strong>.</li>
+</ol>
+<div class="g-warn"><strong>Piège :</strong> pour le périmètre, on <strong>n'additionne pas</strong> les périmètres des deux rectangles (16 + 10 = 26 cm). Le côté où ils se touchent est à l'intérieur de la figure : il ne fait pas partie du tour.</div>
+
+<h2>Comment convertir des aires ?</h2>
+<p>Les unités d'aire ne fonctionnent pas comme les unités de longueur. 1 dm = 10 cm, mais :</p>
+<ul>
+<li>1 dm² = 10 cm × 10 cm = <strong>100 cm²</strong> ;</li>
+<li>1 m² = 10 dm × 10 dm = <strong>100 dm²</strong>, donc 1 m² = <strong>10 000 cm²</strong>.</li>
+</ul>
+<p><strong>Exemples :</strong> 3 m² = 300 dm² ; 250 cm² = 2,5 dm². Si les virgules te gênent, relis <a href="je-ne-comprends-pas-les-nombres-decimaux.html">notre explication des nombres décimaux</a>.</p>
+<div class="g-warn"><strong>Erreur fréquente :</strong> écrire 1 m² = 100 cm². C'est vrai pour les longueurs (1 m = 100 cm), mais pas pour les aires !</div>
+
+<h2>Dans un problème, comment savoir ce qu'on cherche ?</h2>
+<p>Pose-toi la question : <strong>est-ce que je fais le tour, ou est-ce que je remplis ?</strong></p>
+<ul>
+<li><strong>Périmètre</strong> : une clôture, une haie, un ruban autour d'un cadeau, une frise autour d'une pièce, faire le tour d'un terrain en courant.</li>
+<li><strong>Aire</strong> : de la peinture sur un mur, de la moquette, du carrelage, du gazon, la surface d'un appartement.</li>
+</ul>
+<p><strong>Exemple :</strong> un jardin rectangulaire mesure 25 m de long et 12 m de large. Pour la clôture, il faut 2 × (25 + 12) = <strong>74 m</strong> de grillage. Pour le gazon, il faut en semer sur 25 × 12 = <strong>300 m²</strong>.</p>
+<p>Pour lire un énoncé sans te perdre, aide-toi de notre méthode <a href="resoudre-un-probleme-de-maths.html">Résoudre un problème de maths</a>.</p>
+
+<h2>En quelle classe apprend-on l'aire et le périmètre ?</h2>
+<p>D'après le programme officiel de mathématiques du cycle 3 :</p>
+<ul>
+<li><strong>au CM1</strong>, tu apprends ce qu'est le périmètre d'une figure et tu le mesures avec une règle graduée. Tu découvres aussi les aires : on compare des surfaces, puis on mesure des aires avec un quadrillage et le cm². Il n'est pas demandé d'apprendre les formules par cœur ;</li>
+<li><strong>au CM2</strong>, tu utilises le cm², le dm² et le m², tu convertis des aires et tu détermines l'aire d'un carré ou d'un rectangle ;</li>
+<li><strong>en 6e</strong>, les formules du périmètre du carré, du rectangle et du cercle, et celles de l'aire du carré et du rectangle, s'installent progressivement. Tu calcules aussi des périmètres de figures composées.</li>
+</ul>
+{quote("Il n'est pas attendu de mémorisation de formules de périmètres ou d'aires de figures planes au CM1, l'enseignement privilégiant l'acquisition de leur sens", "Programme de mathématiques pour le cycle 3, Bulletin officiel n° 16 du 17 avril 2025")}
+<p>Au CM1, l'important est donc de bien comprendre ce que mesure chaque grandeur, plutôt que de réciter des formules.</p>
+
+<h2>Je m'entraîne</h2>
+<p>Choisis ta classe. Relis la leçon si tu as un doute, puis fais les exercices : la correction est immédiate.</p>
+<div class="g-cta">
+<a href="mesures-cm1.html">Mesures CM1<small>Calculer un périmètre</small></a>
+<a href="mesures-cm2.html">Mesures CM2<small>Périmètre et aire du rectangle, conversions d'aires</small></a>
+<a href="mesures-6e.html">Grandeurs et mesures 6e<small>Aires, périmètres, conversions</small></a>
+</div>
+<p>Leçons : <a href="cours-mesures-cm2.html">cours mesures CM2</a> · <a href="cours-mesures-6e.html">cours mesures 6e</a>.</p>
+""",
+    faq=[
+        ("Quelle est la différence entre l'aire et le périmètre ?", "Le périmètre est la longueur du tour d'une figure : il s'exprime en cm ou en m. L'aire est la place occupée à l'intérieur de la figure : elle s'exprime en cm² ou en m²."),
+        ("Quelle est la formule de l'aire et du périmètre d'un rectangle ?", "Périmètre du rectangle = 2 × (longueur + largeur). Aire du rectangle = longueur × largeur. Par exemple, pour 6 cm sur 4 cm : périmètre = 20 cm et aire = 24 cm²."),
+        ("Deux figures qui ont le même périmètre ont-elles la même aire ?", "Non. Un carré de 5 cm de côté et un rectangle de 9 cm sur 1 cm ont tous les deux un périmètre de 20 cm, mais leurs aires sont 25 cm² et 9 cm²."),
+        ("Combien de cm² dans 1 m² ?", "1 m² = 100 dm² et 1 dm² = 100 cm², donc 1 m² = 10 000 cm². Attention : 1 m = 100 cm pour les longueurs, mais 1 m² n'est pas égal à 100 cm²."),
+    ],
+    cta=[('mesures-cm2.html', 'Exercices mesures CM2', 'Périmètre et aire du rectangle'),
+         ('mesures-6e.html', 'Exercices grandeurs et mesures 6e', 'Corrigés tout de suite'),
+         ('resoudre-un-probleme-de-maths.html', 'Résoudre un problème de maths', 'La méthode pas à pas')],
+    sources=['prog_c3', 'lyon_aireper'],
 ))
 
 # ════════════════════════════════════════════════════════════════════

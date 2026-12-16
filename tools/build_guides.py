@@ -27,7 +27,7 @@ CLUSTERS = [
     ('parents', "Comprendre l'école", ['cned-cours-par-correspondance-primaire', 'classes-et-ages-ecole-primaire-college']),
     ('aide', 'Maths', ['je-ne-comprends-pas-les-fractions', 'apprendre-les-tables-de-multiplication', 'resoudre-un-probleme-de-maths',
                        'poser-une-division', 'proportionnalite-explication', 'theoreme-de-pythagore',
-                       'je-ne-comprends-pas-les-nombres-decimaux']),
+                       'je-ne-comprends-pas-les-nombres-decimaux', 'aire-et-perimetre']),
     ('aide', 'Français', ['homophones-a-a-et-est-son-sont', 'accord-du-participe-passe', 'conjuguer-au-passe-compose']),
 ]
 BY_SLUG = {a['slug']: a for a in ARTICLES}
