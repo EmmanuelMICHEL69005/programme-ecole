@@ -87,6 +87,14 @@ S = {
                     'https://www.service-public.gouv.fr/particuliers/actualites/A16527'),
     'lyon_aireper': ("Académie de Lyon, Maths+ Rhône (référents mathématiques de circonscription) — Aire et périmètre : des concepts à construire sur le long terme",
                      'https://maths-plus.edu69.ac-lyon.fr/wp-content/uploads/sites/92/2022/07/Mot-du-chercheur-aire-et-perimetre.pdf'),
+    'depp_fluence': ("DEPP — Note d'information n° 26.31 (juillet 2026) : Fluence de lecture, une dynamique d'apprentissage plus forte à l'école qu'au collège",
+                     'https://www.education.gouv.fr/sites/default/files/document/deppni-2026-31fluence-de-lecturepdf-518870.pdf'),
+    'onisep_rased': ("Onisep — Le Rased (réseau d'aides spécialisées aux élèves en difficulté) (22 juin 2026)",
+                     'https://www.onisep.fr/inclusion-et-handicap/qui-peut-vous-aider/le-rased-reseau-d-aides-specialisees-aux-eleves-en-difficulte'),
+    'sp_sante_prim': ("Service Public — Santé à l'école primaire (maternelle ou élémentaire) (fiche vérifiée le 15 octobre 2026)",
+                      'https://www.service-public.gouv.fr/particuliers/vosdroits/F1879'),
+    'sp_examens': ("Service Public — Visites médicales de l'enfant : examens obligatoires, à 6 ans et plus (fiche vérifiée le 29 juillet 2026)",
+                   'https://www.service-public.gouv.fr/particuliers/vosdroits/F35490/1'),
 }
 
 def stat(big, text, src):
@@ -1895,6 +1903,81 @@ ARTICLES.append(dict(
          ('entree-en-sixieme.html', "Réussir l'entrée en 6e", 'Organisation, Devoirs faits'),
          ('exercices-gratuits.html', 'Exercices gratuits du CP à la 3e', 'Corrigés, sans inscription')],
     sources=['sp_ief', 'sp_inscr_elem', 'sp_inscr_mat', 'sp_primaire', 'eduscol_elem', 'eduscol_cal', 'decret_cycles', 'onisep_dnb'],
+))
+
+ARTICLES.append(dict(
+    slug='mon-enfant-a-du-mal-a-lire', hub='parents', icon='📖',
+    kicker="Guide parents · Lecture",
+    title="Mon enfant a du mal à lire en CP ou en CE1 : ce qui est normal, quand en parler, à qui",
+    seo_title="Mon enfant a du mal à lire (CP, CE1) : que faire ?",
+    description="Mon enfant a du mal à lire en CP ou CE1 : les attendus officiels, ce qui est fréquent, quand en parler à l'enseignant, le rôle du Rased et du médecin.",
+    intro="Votre enfant lit lentement, bute sur les mots ou n'aime pas lire ? Apprendre à lire prend du temps, et tous les enfants n'avancent pas au même rythme. Voici ce que le programme attend en CP et en CE1, ce que fait l'école pour repérer les difficultés, et à qui vous adresser si vous vous inquiétez.",
+    minutes=6,
+    updated='2026-12-23', updated_fr='23 décembre 2026',
+    tldr=[
+        "Apprendre à lire s'étale sur <strong>tout le cycle 2</strong> (CP, CE1, CE2) : une lecture encore lente en CP ou en début de CE1 est fréquente.",
+        "Le programme fixe des objectifs de fin d'année : en fin de CP, au moins <strong>30 mots par minute</strong> sans préparation (50 après préparation) ; en fin de CE1, <strong>70 mots par minute</strong>.",
+        "L'école repère les élèves fragiles grâce aux <strong>évaluations nationales</strong> de début d'année et doit alors leur proposer une aide adaptée.",
+        "Votre premier interlocuteur est <strong>l'enseignant</strong>. Il peut faire appel au <strong>Rased</strong>, avec votre accord.",
+        "La vue, l'audition et le langage sont vérifiés lors de la <strong>visite médicale de la 6e année</strong> et des examens de santé obligatoires. En cas de doute, parlez-en au médecin : lui seul peut poser un diagnostic.",
+    ],
+    body=f"""
+<h2>Est-ce normal que mon enfant lise encore lentement ?</h2>
+<p>Souvent, oui. Apprendre à lire est l'objectif central du cycle 2, qui va du CP au CE2. Au CP, l'enfant apprend à associer les lettres et les sons et à les assembler en syllabes, puis en mots. Ensuite, il doit <strong>automatiser</strong> ce décodage pour lire plus vite et pouvoir se concentrer sur le sens. Cela demande des mois d'entraînement, et les enfants n'avancent pas tous au même rythme.</p>
+{stat("1 sur 3", "En septembre 2025, en début de CE1, 67,5 % des élèves avaient une maîtrise satisfaisante de la fluence de lecture. Les autres étaient dans le groupe « fragile » (24,2 %) ou « à besoins » (8,3 %), qui ont besoin d'un accompagnement dès le début de l'année.", "DEPP, Note d'information n° 26.31, juillet 2026")}
+<p>Autrement dit, beaucoup d'enfants ont encore besoin de consolider leur lecture en entrant au CE1. Ce n'est ni rare ni le signe d'un échec : c'est précisément le moment où l'école renforce l'entraînement.</p>
+
+<h2>Que doit savoir lire un enfant en fin de CP et de CE1 ?</h2>
+<p>Le programme de français du cycle 2, en vigueur depuis la rentrée 2025, fixe des objectifs de vitesse de lecture à voix haute, sur un texte adapté au niveau de l'enfant :</p>
+<div class="g-table-wrap"><table class="g-table">
+<thead><tr><th>Classe</th><th>Objectif du programme (lecture à voix haute)</th></tr></thead>
+<tbody>
+<tr><td>Milieu du CP</td><td>Déchiffrer entre 15 et 30 mots par minute</td></tr>
+<tr><td>Fin du CP</td><td>Au moins 30 mots par minute sans préparation, 50 après préparation ; déchiffrer tous les mots</td></tr>
+<tr><td>Fin du CE1</td><td>70 mots par minute, en respectant la ponctuation</td></tr>
+<tr><td>Fin du CE2</td><td>90 mots par minute, avec une lecture expressive</td></tr>
+</tbody></table></div>
+<p>Ce sont des <strong>objectifs de fin d'année pour la classe</strong>, pas un examen à faire passer à la maison avec un chronomètre. La vitesse n'est d'ailleurs qu'une partie de la lecture : le programme rappelle que la <strong>compréhension</strong> est la finalité de l'apprentissage. Pour voir tout ce qui est attendu cette année, consultez le <a href="programme-cp.html">programme du CP</a> ou celui du <a href="programme-ce1.html">CE1</a>.</p>
+
+<h2>Comment l'école repère-t-elle les difficultés de lecture ?</h2>
+<p>Les élèves passent des <strong>évaluations nationales</strong> en début de CP et de CE1. À partir du CE1, elles comprennent un exercice de <strong>fluence</strong> : l'enseignant fait lire à l'enfant, seul, un texte à voix haute pendant une minute et compte les mots lus correctement. Cet exercice mesure l'automatisation du décodage ; il n'évalue ni la compréhension ni l'expressivité.</p>
+<p>Le programme demande à l'enseignant de s'appuyer sur ces évaluations pour identifier les élèves dont les acquis sont fragiles, et de mettre <strong>immédiatement</strong> en place pour eux une pédagogie différenciée. Il mesure aussi régulièrement la vitesse de lecture pour former des groupes d'entraînement.</p>
+<p>Si l'aide en classe ne suffit pas, l'équipe peut proposer d'autres dispositifs, comme un <strong>programme personnalisé de réussite éducative</strong> (PPRE). À l'école primaire, depuis le décret du 16 mars 2024, la participation de l'élève au dispositif d'aide mis en place par l'équipe pédagogique est obligatoire. Toutes les aides gratuites de l'école sont détaillées dans notre guide <a href="soutien-scolaire-gratuit.html">Soutien scolaire gratuit</a>.</p>
+
+<h2>Quand faut-il en parler, et à qui ?</h2>
+<p>Inutile d'attendre la fin de l'année : dès que vous vous posez des questions, parlez-en. Trois interlocuteurs peuvent vous aider :</p>
+<ol class="g-steps">
+<li><strong>L'enseignant</strong>, en premier. Demandez un rendez-vous et apportez vos observations : ce qui coince (les sons, les mots longs, la compréhension), depuis quand, comment se passe la lecture du soir. Il vous dira ce qu'il observe en classe et ce qui est mis en place.</li>
+<li><strong>Le Rased</strong> (réseau d'aides spécialisées aux élèves en difficulté). Il réunit des professeurs des écoles spécialisés et un psychologue de l'Éducation nationale, pour les élèves de la maternelle et de l'élémentaire. Il intervient à la demande de l'équipe pédagogique, et les parents doivent donner leur accord avant toute intervention. Si besoin, il peut vous conseiller de vous adresser à des services extérieurs à l'école.</li>
+<li><strong>Le médecin</strong> (médecin traitant ou pédiatre). Une difficulté de lecture peut avoir des causes variées ; seul un professionnel de santé peut dire s'il y a un problème de santé et, si nécessaire, vous orienter vers un spécialiste.</li>
+</ol>
+<div class="g-warn"><strong>Pas de diagnostic sur Internet :</strong> une lecture lente ne suffit pas à conclure à un trouble. Évitez les tests en ligne et les conclusions hâtives ; appuyez-vous sur l'enseignant et sur le médecin.</div>
+
+<h2>La vue, l'audition et le langage sont-ils vérifiés ?</h2>
+<p>Oui, à plusieurs moments. Pendant la scolarité en primaire, une <strong>visite médicale</strong> est prévue au cours de la 6e année de l'enfant, en grande section ou au CP. Elle est gratuite et la présence d'un parent est fortement conseillée. Son objectif principal est de repérer les signes qui peuvent entraîner des difficultés d'apprentissage : <strong>problèmes visuels, auditifs ou troubles du langage</strong>.</p>
+{stat("6 ans, 8-9 ans…", "Des examens de santé obligatoires sont aussi prévus chez le médecin généraliste ou le pédiatre, notamment à 6 ans puis entre 8 et 9 ans. Ils comprennent un dépistage des troubles de la vue, de l'audition et du langage, et sont remboursés à 100 %, hors dépassements d'honoraires.", "Service Public, fiche « Visites médicales de l'enfant : examens obligatoires »")}
+<p>Si vous avez un doute sur la vue ou l'audition de votre enfant, n'attendez pas ces rendez-vous : parlez-en à son médecin.</p>
+
+<h2>Comment l'aider à la maison sans pression ?</h2>
+<ul>
+<li><strong>Quelques minutes chaque jour</strong> : de courtes séances régulières sont plus faciles à tenir qu'une longue séance. En classe aussi, le programme prévoit de lire tous les jours.</li>
+<li><strong>Lisez avec lui les textes de la classe</strong> : au CP, l'enseignant donne des textes que l'enfant peut déchiffrer avec les sons déjà appris : c'est sur ces textes qu'il peut réussir et prendre confiance.</li>
+<li><strong>Faites-le lire à voix haute</strong>, puis posez une ou deux questions sur l'histoire : « Qui ? Où ? Que se passe-t-il ensuite ? »</li>
+<li><strong>Continuez à lui lire des histoires</strong> plus longues qu'il ne pourrait lire seul : cela nourrit son vocabulaire, sa compréhension et son envie de lire.</li>
+<li><strong>Valorisez les progrès</strong> plutôt que les erreurs, et arrêtez si la séance tourne aux larmes. Notre article <a href="mon-enfant-n-y-arrive-pas.html">Mon enfant dit « je n'y arrive pas »</a> donne les bons réflexes.</li>
+</ul>
+<p>Pour varier, de courts exercices corrigés tout de suite aident aussi à consolider : voyez nos <a href="orthographe-cp.html">exercices d'orthographe de CP</a>, de <a href="vocabulaire-cp.html">vocabulaire</a> et nos <a href="ressources.html">fiches gratuites à imprimer</a>.</p>
+""",
+    faq=[
+        ("Mon enfant lit lentement en CE1, est-ce grave ?", "Pas forcément. En septembre 2025, environ un élève sur trois avait encore, en début de CE1, une fluence de lecture jugée « fragile » ou « à besoins ». L'objectif du programme est d'atteindre 70 mots par minute en fin de CE1. Parlez-en à l'enseignant : il sait où en est votre enfant et ce qui est prévu pour l'aider."),
+        ("Combien de mots par minute doit lire un enfant en fin de CP ?", "Le programme fixe, en fin de CP, au moins 30 mots par minute sur un texte adapté lu sans préparation, et 50 mots par minute après préparation. Ce sont des objectifs de fin d'année, pas un test à faire passer à la maison."),
+        ("Qu'est-ce que le Rased ?", "C'est le réseau d'aides spécialisées aux élèves en difficulté, composé de professeurs des écoles spécialisés et d'un psychologue de l'Éducation nationale. Il intervient à la demande de l'équipe pédagogique, et les parents doivent donner leur accord avant toute intervention."),
+        ("Faut-il consulter un médecin si mon enfant a du mal à lire ?", "Commencez par en parler à l'enseignant. Si vous avez un doute sur la santé de votre enfant (vue, audition, langage), parlez-en à son médecin traitant ou à son pédiatre : seul un professionnel de santé peut poser un diagnostic et, si besoin, orienter vers un spécialiste."),
+    ],
+    cta=[('soutien-scolaire-gratuit.html', 'Soutien scolaire gratuit', "Les aides proposées par l'école"),
+         ('programme-cp.html', 'Le programme de CP', 'Leçons et exercices'),
+         ('mon-enfant-n-y-arrive-pas.html', "Mon enfant dit « je n'y arrive pas »", 'Les bons réflexes')],
+    sources=['prog_c2_fr', 'eduscol_cal', 'depp_fluence', 'onisep_rased', 'ih2ef_accomp', 'sp_sante_prim', 'sp_examens'],
 ))
 
 # ── Pages hub ─────────────────────────────────────────────────────────
