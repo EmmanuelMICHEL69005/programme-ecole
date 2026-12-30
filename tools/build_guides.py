@@ -29,7 +29,8 @@ CLUSTERS = [
     ('aide', 'Maths', ['je-ne-comprends-pas-les-fractions', 'apprendre-les-tables-de-multiplication', 'resoudre-un-probleme-de-maths',
                        'poser-une-division', 'proportionnalite-explication', 'theoreme-de-pythagore',
                        'je-ne-comprends-pas-les-nombres-decimaux', 'aire-et-perimetre']),
-    ('aide', 'Français', ['homophones-a-a-et-est-son-sont', 'accord-du-participe-passe', 'conjuguer-au-passe-compose']),
+    ('aide', 'Français', ['homophones-a-a-et-est-son-sont', 'accord-du-participe-passe', 'conjuguer-au-passe-compose',
+                          'homophones-ce-se-c-est-s-est']),
 ]
 BY_SLUG = {a['slug']: a for a in ARTICLES}
 

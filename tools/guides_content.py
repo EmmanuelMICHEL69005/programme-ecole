@@ -95,6 +95,10 @@ S = {
                       'https://www.service-public.gouv.fr/particuliers/vosdroits/F1879'),
     'sp_examens': ("Service Public — Visites médicales de l'enfant : examens obligatoires, à 6 ans et plus (fiche vérifiée le 29 juillet 2026)",
                    'https://www.service-public.gouv.fr/particuliers/vosdroits/F35490/1'),
+    'oqlf_ce_se': ("Office québécois de la langue française, Banque de dépannage linguistique — Les homophones ce et se",
+                   'https://vitrinelinguistique.oqlf.gouv.qc.ca/22440/la-grammaire/les-homophones-grammaticaux/les-homophones-ce-et-se'),
+    'oqlf_cest_sest': ("Office québécois de la langue française, Banque de dépannage linguistique — Les homophones c'est et s'est",
+                       'https://vitrinelinguistique.oqlf.gouv.qc.ca/22602/la-grammaire/les-homophones-grammaticaux/les-homophones-cest-et-sest'),
 }
 
 def stat(big, text, src):
@@ -1156,6 +1160,133 @@ ARTICLES.append(dict(
          ('accord-du-participe-passe.html', "L'accord du participe passé", 'Être, avoir, COD placé avant'),
          ('aide.html', "Toute l'aide aux élèves", 'Maths et français')],
     sources=['prog_c2_fr', 'prog_c3_fr', 'eval_cm2_conj', 'oqlf_aux'],
+))
+
+ARTICLES.append(dict(
+    slug='homophones-ce-se-c-est-s-est', hub='aide', icon='🔀',
+    kicker='Aide élèves · Français',
+    title="ce ou se ? c'est, s'est ou sait ? Les astuces pour ne plus te tromper",
+    seo_title="Homophones ce/se, c'est/s'est/sait : les astuces",
+    description="Ce ou se ? C'est, s'est ou sait ? Une astuce de remplacement pour chaque homophone, des exemples, les erreurs fréquentes et des exercices corrigés (CE2-6e).",
+    intro="« Il ce lave » ou « il se lave » ? « Il c'est trompé » ou « il s'est trompé » ? Ces mots se prononcent pareil, mais ils n'ont pas le même rôle dans la phrase. Pour chacun, un petit test de remplacement te donne la réponse.",
+    minutes=5,
+    updated='2026-12-30', updated_fr='30 décembre 2026',
+    tldr=[
+        "<strong>se</strong> est toujours devant un <strong>verbe</strong> : si tu mets « je » à la place du sujet, il devient <strong>me</strong> (il se lave → je me lave).",
+        "<strong>ce</strong> est devant un <strong>nom</strong> (ce chien, tu peux dire « ce chien-là ») ou devant <strong>qui, que, être</strong> (ce que je veux, c'est…).",
+        "<strong>c'est</strong> : tu peux dire <strong>cela est</strong> ou <strong>c'était</strong> (c'est mon ami → c'était mon ami).",
+        "<strong>s'est</strong> : il est suivi d'un participe passé, et avec « je » il devient <strong>me suis</strong> (il s'est trompé → je me suis trompé).",
+        "<strong>sait / sais</strong> : c'est le verbe <strong>savoir</strong> ; tu peux dire <strong>savait / savais</strong> (elle sait nager → elle savait nager).",
+    ],
+    body=f"""
+<h2>La méthode : je remplace</h2>
+<p>Comme pour <a href="homophones-a-a-et-est-son-sont.html">a/à, et/est ou son/sont</a>, quand tu hésites, <strong>remplace le mot</strong> par un autre. Si la phrase garde son sens, tu as trouvé. Remplacer un mot pour mieux comprendre la phrase, c'est une « manipulation » que le programme de CM1 demande d'apprendre.</p>
+<p>Il y a deux tests à connaître :</p>
+<ul>
+<li><strong>le test du « je »</strong> : tu mets « je » à la place du sujet. Si le petit mot devient <strong>me</strong>, c'est <strong>se</strong> (ou <strong>s'</strong>) ;</li>
+<li><strong>le test du « cela »</strong> : si tu peux dire « cela est » ou « c'était », c'est <strong>c'est</strong>.</li>
+</ul>
+
+<h2>ce ou se ?</h2>
+<p><strong>se</strong> est un pronom qui va toujours avec un <strong>verbe</strong>, comme dans <em>se laver</em>, <em>se lever</em>, <em>se promener</em>. Il change selon la personne : je <strong>me</strong> lave, tu <strong>te</strong> laves, il <strong>se</strong> lave.</p>
+<ul>
+<li>Le chat <strong>se</strong> cache sous le lit. → Je <em>me</em> cache sous le lit. ✔ Donc « se ».</li>
+<li>Les enfants <strong>se</strong> lèvent tôt. → Je <em>me</em> lève tôt. ✔ Donc « se ».</li>
+</ul>
+<p><strong>ce</strong> sert à montrer ou à désigner quelque chose. On le trouve :</p>
+<ul>
+<li><strong>devant un nom</strong> : <strong>ce</strong> chien, <strong>ce</strong> matin, <strong>ce</strong> petit chat. Tu peux ajouter <strong>-là</strong> après le nom : <em>ce chien-là</em> ✔ ;</li>
+<li><strong>devant qui, que ou le verbe être</strong> : <strong>ce</strong> qui compte, <strong>ce</strong> que je veux, <strong>c'</strong>est beau.</li>
+</ul>
+<div class="g-tip"><strong>Pour t'en souvenir :</strong> devant un nom, <strong>ce</strong> a deux cousins. Devant un nom masculin qui commence par une voyelle, on écrit <strong>cet</strong> (cet arbre) ; devant un nom féminin, <strong>cette</strong> (cette fleur). Si tu peux dire « cette » en changeant le nom, c'est bien <strong>ce</strong> : ce garçon → cette fille.</div>
+<div class="g-warn"><strong>Devant une voyelle, on écrit s' :</strong> « Il <strong>s'</strong>appelle Tom » (je <em>m'</em>appelle Tom ✔). Écrire « il c'appelle » est une erreur fréquente.</div>
+
+<h2>c'est ou s'est ?</h2>
+<p><strong>c'est</strong> = <strong>ce</strong> + le verbe être. Tu peux le remplacer par <strong>cela est</strong> ou par <strong>c'était</strong>.</p>
+<ul>
+<li><strong>C'est</strong> mon meilleur ami. → <em>C'était</em> mon meilleur ami. ✔ Donc « c'est ».</li>
+<li><strong>C'est</strong> facile. → <em>Cela est</em> facile. ✔</li>
+</ul>
+<p><strong>s'est</strong> = <strong>se</strong> + le verbe être. Il sert à former le passé composé des verbes comme <em>se lever</em>, <em>se tromper</em>, <em>se blesser</em>. Il a un sujet devant lui et il est suivi d'un <strong>participe passé</strong>. Avec « je », il devient <strong>me suis</strong>.</p>
+<ul>
+<li>Léo <strong>s'est</strong> trompé. → Je <em>me suis</em> trompé. ✔ Donc « s'est ».</li>
+<li>Elle <strong>s'est</strong> levée tôt. → Je <em>me suis</em> levée tôt. ✔</li>
+</ul>
+<div class="g-tip"><strong>Et après s'est ?</strong> Le participe passé s'accorde souvent avec le sujet : elle s'est lev<strong>ée</strong>. Il y a des cas particuliers, que tu étudieras plus tard. Pour la règle générale, lis notre guide sur <a href="accord-du-participe-passe.html">l'accord du participe passé</a>.</div>
+
+<h2>Et sait, sais ?</h2>
+<p><strong>sait</strong> et <strong>sais</strong> viennent du verbe <strong>savoir</strong>. Tu peux les remplacer par <strong>savait</strong> ou <strong>savais</strong>.</p>
+<ul>
+<li>Ma sœur <strong>sait</strong> nager. → Ma sœur <em>savait</em> nager. ✔ Donc « sait ».</li>
+<li>Je <strong>sais</strong> ma leçon. → Je <em>savais</em> ma leçon. ✔ Donc « sais ».</li>
+</ul>
+<p>Attention à la dernière lettre : je <strong>sais</strong>, tu <strong>sais</strong> (avec un <strong>s</strong>), mais il, elle, on <strong>sait</strong> (avec un <strong>t</strong>).</p>
+
+<h2>Et au passé : c'était ou s'était ?</h2>
+<p>Les mêmes tests marchent à l'imparfait.</p>
+<ul>
+<li><strong>C'était</strong> facile. → <em>Cela était</em> facile. ✔ Donc « c'était ».</li>
+<li>Le chien <strong>s'était</strong> perdu. → Je <em>m'étais</em> perdu. ✔ Donc « s'était ».</li>
+</ul>
+
+<h2>Le tableau à retenir</h2>
+<div class="g-table-wrap"><table class="g-table">
+<thead><tr><th>Homophone</th><th>Le test</th><th>Exemple</th></tr></thead>
+<tbody>
+<tr><td>se / s'</td><td>avec <strong>je</strong>, il devient <strong>me</strong></td><td>Il se lave. Il s'appelle Tom.</td></tr>
+<tr><td>ce</td><td>devant un nom : <strong>…-là</strong> ; ou devant qui, que, être</td><td>Ce livre est à moi. Ce que je veux…</td></tr>
+<tr><td>c'est</td><td><strong>cela est</strong> ou <strong>c'était</strong></td><td>C'est mon ami.</td></tr>
+<tr><td>s'est</td><td>avec <strong>je</strong> : <strong>me suis</strong></td><td>Il s'est trompé.</td></tr>
+<tr><td>sait / sais</td><td><strong>savait / savais</strong></td><td>Elle sait lire. Je sais.</td></tr>
+</tbody></table></div>
+<p>Et pour <strong>ces</strong> et <strong>ses</strong>, qui se prononcent presque pareil : l'astuce (<em>mes</em> ou <em>…-là</em>) est dans <a href="homophones-a-a-et-est-son-sont.html">notre guide des homophones a/à, et/est, son/sont…</a></p>
+
+<h2>Les erreurs fréquentes</h2>
+<div class="g-table-wrap"><table class="g-table">
+<thead><tr><th>Faux</th><th>Le test</th><th>Juste</th></tr></thead>
+<tbody>
+<tr><td>Il ce lave.</td><td>je <em>me</em> lave → c'est « se »</td><td>Il se lave.</td></tr>
+<tr><td>Il c'est trompé.</td><td>je <em>me suis</em> trompé → c'est « s'est »</td><td>Il s'est trompé.</td></tr>
+<tr><td>S'est mon livre.</td><td><em>c'était</em> mon livre → c'est « c'est »</td><td>C'est mon livre.</td></tr>
+<tr><td>Il c'est faire du vélo.</td><td>il <em>savait</em> faire du vélo → c'est « sait »</td><td>Il sait faire du vélo.</td></tr>
+<tr><td>Se matin, il pleut.</td><td><em>ce</em> matin<em>-là</em> → c'est « ce »</td><td>Ce matin, il pleut.</td></tr>
+</tbody></table></div>
+
+<h2>À toi de jouer</h2>
+<p>Complète chaque phrase, puis vérifie avec les tests :</p>
+<ol class="g-steps">
+<li>Tom … est réveillé à 7 heures. <em>(Réponse : s'. Je me suis réveillé.)</em></li>
+<li>… gâteau est délicieux. <em>(Réponse : Ce. Ce gâteau-là.)</em></li>
+<li>Elle … que … difficile. <em>(Réponse : sait, c'est. Elle savait que c'était difficile.)</em></li>
+<li>Les oiseaux … posent sur la branche. <em>(Réponse : se. Je me pose.)</em></li>
+</ol>
+
+<h2>En quelle classe apprend-on ces homophones ?</h2>
+<p>Au CM1, le programme officiel de français demande d'apprendre à reconnaître les <strong>déterminants démonstratifs</strong> (comme <em>ce</em>, <em>cet</em>, <em>cette</em>) et à distinguer les <strong>pronoms personnels sujets</strong> des <strong>pronoms personnels compléments</strong> (comme <em>me</em>, <em>te</em>, <em>se</em>). Il insiste aussi sur les manipulations, dont le remplacement, qui sont la base de nos astuces :</p>
+{quote("Comprendre et utiliser les manipulations syntaxiques […] : déplacement, suppression (ou effacement), substitution (ou remplacement), addition (ou ajout), encadrement", "Programme de français pour le cycle 3, objectifs du CM1, Bulletin officiel n° 16 du 17 avril 2025")}
+<p>Sur École Facile, tu trouveras des exercices sur <em>ce/se</em> en CE1 et en CM1, et sur <em>c'est/s'est</em> en CE2, en CM2 et en 6e.</p>
+
+<h2>Je m'entraîne</h2>
+<p>Choisis ta classe et fais les exercices : la correction est immédiate.</p>
+<div class="g-cta">
+<a href="orthographe-ce1.html">Orthographe CE1<small>ce ou se ?</small></a>
+<a href="orthographe-ce2.html">Orthographe CE2<small>ces, ses, c'est, s'est</small></a>
+<a href="orthographe-cm1.html">Orthographe CM1<small>ce ou se ?</small></a>
+<a href="orthographe-cm2.html">Orthographe CM2<small>ces, ses, c'est, s'est</small></a>
+<a href="orthographe-6e.html">Orthographe 6e<small>ces, ses, c'est ou s'est ?</small></a>
+</div>
+<p>Leçons : <a href="cours-orthographe-ce2.html">cours CE2</a> · <a href="cours-orthographe-cm1.html">cours CM1</a> · <a href="cours-orthographe-cm2.html">cours CM2</a>. Sur papier : la <a href="ressources.html">fiche d'exercices d'homophones avec corrigé</a>.</p>
+""",
+    faq=[
+        ("Comment savoir si on écrit ce ou se ?", "Mets « je » à la place du sujet. Si le petit mot devient « me », écris « se » : il se lave → je me lave. Si le mot est devant un nom (ce chien) ou devant qui, que, être (ce que je veux, c'est), écris « ce »."),
+        ("Comment ne plus confondre c'est et s'est ?", "Essaie de dire « cela est » ou « c'était » : si ça marche, écris « c'est ». Si, avec « je », le mot devient « me suis » (il s'est trompé → je me suis trompé), écris « s'est »."),
+        ("Quand écrit-on sait ?", "« sait » est le verbe savoir avec il, elle ou on : elle sait nager. Tu peux le remplacer par « savait ». Avec je et tu, on écrit « sais »."),
+        ("Pourquoi écrit-on « il s'appelle » et pas « il c'appelle » ?", "Parce que c'est le verbe s'appeler : avec « je », on dit « je m'appelle ». Le « s' » est le pronom « se » devant une voyelle."),
+    ],
+    cta=[('orthographe-cm2.html', 'Exercices orthographe CM2', 'Corrigés tout de suite'),
+         ('homophones-a-a-et-est-son-sont.html', 'Les autres homophones', 'a/à, et/est, son/sont, ces/ses…'),
+         ('accord-du-participe-passe.html', "L'accord du participe passé", 'Être, avoir, COD placé avant')],
+    sources=['prog_c3_fr', 'oqlf_ce_se', 'oqlf_cest_sest'],
 ))
 
 # ════════════════════════════════════════════════════════════════════
